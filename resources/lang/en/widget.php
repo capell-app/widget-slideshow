@@ -9,7 +9,7 @@ return [
     'label' => 'Slideshow', 'accessible_label' => 'Accessible label', 'slides' => 'Slides', 'image' => 'Image',
     'alt' => 'Alternative text', 'caption' => 'Caption', 'cta_label' => 'Call to action label', 'cta_url' => 'Call to action URL',
     'auto_advance' => 'Advance automatically',
-    'auto_advance_helper' => 'Previous and Next are always shown for more than one slide. Visitors can pause automatic advancement, and it stops while they hover over or focus the slideshow and when they prefer reduced motion.',
+    'auto_advance_helper' => 'Visitors can pause autoplay. It also stops on hover, focus and for reduced motion. Previous and Next always show.',
     'slide_position' => ':position of :total',
     'previous_slide' => 'Previous slide', 'next_slide' => 'Next slide',
     'pause' => 'Pause', 'resume' => 'Resume',

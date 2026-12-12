@@ -9,7 +9,7 @@ Editors add a Slideshow block from Layout Builder, the page builder. You name th
 Tick Advance automatically and the slides move on every five seconds, with a Pause button for visitors. If a visitor's device asks for reduced motion, the slideshow starts paused and they can press Resume.
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-slideshow).
-- **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-slideshow).
+- **Licence:** Published under MIT in `composer.json`.
 - **Requires:** `PHP ^8.4`, `capell-app/admin ^1.0`, `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/layout-builder ^1.0.44`, `spatie/laravel-package-tools ^1.0`.
 - **Install:** `composer require capell-app/widget-slideshow:@beta`.
 
